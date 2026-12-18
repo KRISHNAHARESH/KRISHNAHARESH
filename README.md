@@ -137,21 +137,6 @@ An AI-powered traffic management concept designed to detect and analyze vehicles
 
 ---
 
-### 🌱 Smart Irrigation System
-
-**Python • IoT • Machine Learning**
-
-A smart agriculture concept that uses environmental and soil information to help optimize irrigation and reduce unnecessary water usage.
-
-**Key Areas:**
-* Soil moisture monitoring
-* Automated irrigation
-* Data analysis
-* Smart agriculture
-* Water optimization
-
----
-
 ### ☕ Couples Café
 
 **HTML • CSS • JavaScript**
